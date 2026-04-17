@@ -1,0 +1,345 @@
+/* ================= PALETA DE CORES EXATA ================= */
+:root {
+    --color-green: #0C1519;
+    --color-orange: #162127;
+    --color-yellow: #3A3534;
+    --color-cream: #D0C2AC;
+    --color-text-dark: rgb(82, 94, 99);
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: var(--color-cream);
+    color: var(--color-text-dark);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+}
+
+/* ================= HEADER (BLOCO ESCURO) ================= */
+.top-green-block {
+    background-color: var(--color-green);
+    color: var(--color-cream);
+    min-height: 100vh;
+    padding: 30px 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--color-cream);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-nav {
+    background-color: var(--color-yellow);
+    color: var(--color-cream) !important;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+/* ================= EFEITO DA IMAGEM SOBREPOSTA ================= */
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 80px; 
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    position: relative;
+}
+
+/* A caixa que segura a imagem para não quebrar o layout */
+.caixa-mae {
+    position: relative;
+    width: 350px;
+    height: 450px;
+}
+
+/* O quadrado de fundo */
+.fundo-laranja {
+    position: absolute;
+    background-color: var(--color-orange); 
+    width: 300px;  
+    height: 400px; 
+    top: 50px;     
+    left: 0;       
+    z-index: 1;    
+}
+
+/* A foto principal (Monet) */
+.foto-principal {
+    position: absolute;
+    width: 300px;  
+    height: 400px; 
+    object-fit: cover; 
+    object-position: top; /* Foca na parte de cima da pintura */
+    top: 0;        
+    left: 40px;    
+    z-index: 2;    
+    box-shadow: -10px 10px 20px rgba(0,0,0,0.4); 
+}
+
+/* ================= TIPOGRAFIA SOBREPOSTA (PORTFOLIO) ================= */
+.hero-text-area {
+    display: flex;
+    flex-direction: column;
+    z-index: 3;
+}
+
+.title-main {
+    font-family: var(--font-serif);
+    font-size: 7.5rem; 
+    line-height: 0.8;
+    text-transform: uppercase;
+}
+
+.title-solid {
+    color: var(--color-cream);
+}
+
+.title-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--color-yellow);
+}
+
+.links-social-top {
+    font-size: 0.9rem;
+    line-height: 2;
+    margin-top: 20px;
+    color: var(--color-cream);
+}
+
+.scroll-down-badge {
+    background-color: var(--color-yellow);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--color-cream);
+}
+
+/* ================= CONTEÚDO CREME (SOBRE MIM) ================= =*/
+.main-content {
+    padding: 80px 50px 50px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.intro-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.hero-greeting {
+    font-family: var(--font-serif);
+    font-size: 5rem;
+    line-height: 1;
+    margin-bottom: 20px;
+    color: var(--color-green);
+}
+
+.btn-orange {
+    background-color: var(--color-orange);
+    color: var(--color-cream);
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Foto Lateral e Contato */
+.sidebar-photo-area {
+    width: 40%;
+}
+
+.sidebar-info-badges {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    background-color: var(--color-yellow);
+    color: var(--color-cream);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.badge-orange {
+    background-color: var(--color-orange);
+}
+
+.photo-container-black {
+    background-color: var(--color-green);
+    padding: 20px;
+    position: relative;
+}
+
+.photo-sidebar {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.contact-box {
+    color: var(--color-cream);
+    margin-top: 20px;
+}
+
+.contact-box h3 {
+    margin-bottom: 10px;
+    font-family: var(--font-serif);
+}
+
+/* ================= GRID DE DETALHES ================= */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.block-title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--color-yellow);
+}
+
+.yellow-box {
+    background-color: var(--color-yellow);
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.yellow-box .block-title {
+    color: var(--color-cream); 
+}
+
+.yellow-box p, .yellow-box h4 {
+    color: var(--color-cream);
+}
+
+.timeline-list {
+    list-style: none;
+}
+
+.timeline-list li {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.year {
+    font-weight: 700;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.tag {
+    background-color: var(--color-text-dark);
+    color: var(--color-cream);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+/* ================= EFEITOS DE MOVIMENTO (HOVER) ================= */
+
+/* Suaviza a mudança de todos os botões e links */
+a, .btn-nav, .btn-orange, .foto-principal {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Os botões crescem um pouquinho e ganham sombra */
+.btn-nav:hover, .btn-orange:hover {
+    transform: scale(1.05) translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+/* O texto dos links do menu fica da cor amarela ao passar o mouse */
+.nav-links a:hover {
+    color: var(--color-yellow);
+}
+
+/* A foto do Monet se afasta um pouquinho do fundo laranja, dando um efeito 3D */
+.foto-principal:hover {
+    transform: translate(-5px, -5px);
+    box-shadow: -15px 15px 25px rgba(0,0,0,0.5);
+}
+/* ================= GALERIA DE TRABALHOS ================= */
+
+/* ... (Mantenha o resto do código da galeria que você já tem) ... */
+
+/* ESTE É O NOVO ESTILO PARA AS IMAGENS: */
+.work-image {
+    width: 100%; /* A imagem ocupa toda a largura do card */
+    height: 180px; /* Altura fixa para que todas as capas tenham o mesmo tamanho */
+    object-fit: cover; /* ISSO É A MÁGICA! A imagem corta as bordas mas não se esmaga */
+    border-radius: 5px; /* Bordas arredondadas suaves */
+    margin-bottom: 20px; /* Dá espaço para o texto abaixo */
+    display: block;
+}
+/* Isso faz as fotos ficarem todas do mesmo tamanho e bonitas */
+.work-image {
+    width: 100%;
+    height: 200px;      /* Altura fixa para alinhar tudo */
+    object-fit: cover;  /* Faz a imagem preencher o espaço sem esticar */
+    border-radius: 8px; /* Arredonda os cantos */
+    margin-bottom: 15px;
+}
